@@ -3,7 +3,7 @@ Supporting computational package for the paper "The Vallentin lattice $\mathsf L
 
 Date: November 28, 2026
 
-The paper is available on arXiv: [https://doi.org/10.48550/arXiv.2611.28562](https://doi.org/10.48550/arXiv.2611.28562){:target="_blank" rel="noopener"}.
+The paper is available on arXiv: [https://doi.org/10.48550/arXiv.2611.28562](https://doi.org/10.48550/arXiv.2611.28562).
 
 Computational details
 
