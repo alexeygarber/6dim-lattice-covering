@@ -1,7 +1,9 @@
 # 6dim-lattice-covering
-Supporting computational package for the paper "The Schürmann-Vallentin lattice $\mathsf L_6^c$ gives the thinnest lattice sphere covering in dimension six" by Alexey Garber
+Supporting computational package for the paper "The Vallentin lattice $\mathsf L_6^c$ gives the thinnest lattice sphere covering in dimension six" by Alexey Garber
 
-Date: November 20, 2026
+Date: November 28, 2026
+
+The paper is available on arXiv: [https://doi.org/10.48550/arXiv.2611.28562](https://doi.org/10.48550/arXiv.2611.28562).
 
 Computational details
 
@@ -24,3 +26,7 @@ Outputs from scripts from Sections 8 and 9 are in the corresponding folders. Scr
 
 Section 10 of the paper  
 [exact_form/Q6c_exact.sage](exact_form/Q6c_exact.sage) - Contains SageMath verification of the exact expression for the quadratic form $Q_6^c$ using computations in the field $\mathbb Q(x)$ where x is a root of a polynomial of degree 19 with integer coefficients. The script verifies that the given quadratic form has prescribed Delaunay triangulation and that it maximizes determinant on its secondary cone.
+
+Bonus computation for Section 3 of the paper
+[bonus_local_E6star/local_E6star.py](bonus_local_E6star/local_E6star.py) - Verifies Schürmann and Vallentin's Proposition 3.4 (Theorem 11.6 from their paper) with our standard determinant threshold 4.395397. The python script checks that among all triangulations refining the Delaunay tessellation of E_6^*, exactly 432 triangulations may have covering radius at most 1 and determinant of the corresponding quadratic form is greater than 4.395397. This coincides with the symmetry group expectations from the Vallentin lattice Q_6^c. This computation is not referred in the paper. This is the only script that uses an alternative cvxpy solver if Clarabel fails.
+
